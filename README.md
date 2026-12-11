@@ -353,6 +353,7 @@ See [Helpful Tools & Utilities](#helpful-tools-&-utilities) section for tools to
 
 > Access to research papers, genetic data, and specialized datasets.
 
+- <img src="https://cdn.simpleicons.org/fastapi/009688" height="14"/> [Japan Gov & e-Gov Law MCP](https://github.com/yatagarasu-lab/streamcraft-jp-gov-mcp) - Keyless Streamable HTTP MCP server for Japan Digital Agency e-Gov Law API v2 (statute & clause search), 320+ jGrants subsidies, and 2027 Japanese labor/immigration compliance calculators.
 - <img src="https://cdn.simpleicons.org/arxiv/B31B1B" height="14"/> [ArXiv](https://github.com/blazickjp/arxiv-mcp-server) - Search ArXiv research papers
 - <img src="https://api.iconify.design/mdi:dna.svg?color=%23E34234" height="14"/> [Ancestry](https://github.com/reeeeemo/ancestry-mcp) - Read .ged files and genetic data
 - <img src="https://probe.dev/favicon.ico" height="14"/> [Probe.dev](https://mcp.probe.dev) - Professional media analysis and validation MCP server with FFprobe, MediaInfo, and comprehensive reporting capabilities
